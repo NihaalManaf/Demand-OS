@@ -1,4 +1,4 @@
-# Demand-OS
+![Demand OS — pixel art of a smiling computer against a purple sunset](assets/demand-os.svg)
 
 A retro dashboard for researching demand, testing paid offers and reviewing product launches.
 
